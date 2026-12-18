@@ -255,7 +255,7 @@ Ran all test suites.
 
 | View | Screenshot |
 | --- | --- |
-| **Dashboard Overview** | ![<img width="1215" height="662" alt="image" src="https://github.com/user-attachments/assets/f00350ca-086d-489d-8276-99340319d979" />
+| **Dashboard Overview** | <img width="1917" height="961" alt="image" src="https://github.com/user-attachments/assets/1b1e2a23-6351-4420-8b76-eac09c87f6bd" />
 |
 | **Monitor Detail & 24h Latency Chart** | ![Monitor Detail](docs/screenshots/02-monitor-detail.png) |
 | **Incident Drawer & Runbook Notes** | ![Incident Drawer](docs/screenshots/03-incident-drawer.png) |
