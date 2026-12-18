@@ -255,11 +255,17 @@ Ran all test suites.
 
 | View | Screenshot |
 | --- | --- |
-| **Dashboard Overview** | <img width="1917" height="961" alt="image" src="https://github.com/user-attachments/assets/1b1e2a23-6351-4420-8b76-eac09c87f6bd" />
+| **Dashboard Overview** | <img width="1517" height="130" alt="image" src="https://github.com/user-attachments/assets/63c6219e-5928-4813-8f7f-1d0c637248d8" />
+
 |
-| **Monitor Detail & 24h Latency Chart** | ![Monitor Detail](docs/screenshots/02-monitor-detail.png) |
-| **Incident Drawer & Runbook Notes** | ![Incident Drawer](docs/screenshots/03-incident-drawer.png) |
-| **Backend Jest Tests Passing** | ![Tests Passing](docs/screenshots/04-tests-passing.png) |
+| **Monitor Detail & 24h Latency Chart** | <img width="1583" height="948" alt="image" src="https://github.com/user-attachments/assets/e06b9a04-02ea-48c6-b08f-0b0fd56c0da4" />
+
+ |
+| **Incident Drawer & Runbook Notes** | <img width="1917" height="945" alt="image" src="https://github.com/user-attachments/assets/e8b4ff5c-48b7-4b51-8bf0-d1479e8e5894" />
+|
+| **Backend Jest Tests Passing** | <img width="1386" height="297" alt="image" src="https://github.com/user-attachments/assets/bf31d748-7b93-47b0-9071-2e93b2d43149" />
+
+ |
 
 ---
 
