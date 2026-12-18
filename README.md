@@ -255,7 +255,8 @@ Ran all test suites.
 
 | View | Screenshot |
 | --- | --- |
-| **Dashboard Overview** | ![OpsPulse Dashboard](docs/screenshots/01-dashboard.png) |
+| **Dashboard Overview** | ![<img width="1215" height="662" alt="image" src="https://github.com/user-attachments/assets/f00350ca-086d-489d-8276-99340319d979" />
+|
 | **Monitor Detail & 24h Latency Chart** | ![Monitor Detail](docs/screenshots/02-monitor-detail.png) |
 | **Incident Drawer & Runbook Notes** | ![Incident Drawer](docs/screenshots/03-incident-drawer.png) |
 | **Backend Jest Tests Passing** | ![Tests Passing](docs/screenshots/04-tests-passing.png) |
